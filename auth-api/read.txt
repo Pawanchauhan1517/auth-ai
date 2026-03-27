@@ -1,0 +1,42 @@
+1.register
+
+http://localhost:5000/api/auth/register
+
+{
+    "name": "Pawan",
+    "email": "pawanchauhan150051@gmail.com",
+    "password": "Pawan@123"
+}
+
+
+
+2.emailverify
+
+ http://localhost:5000/api/auth/verify-email
+
+{
+  "email": "pawanchauhan150051@gmail.com",
+  "otp": "173456"
+}
+
+
+
+3.resendotp
+
+http://localhost:5000/api/auth/resend-otp
+{
+
+     "email": "pawanchauhan150051@gmail.com",
+}
+
+
+
+
+4.login
+http://localhost:5000/api/auth/login
+
+{
+
+     "email": "pawanchauhan150051@gmail.com",
+     "password":"123"
+}
